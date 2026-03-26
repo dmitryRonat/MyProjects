@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Строительная компания</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-line" aria-hidden="true">
+        <span></span>
+    </div>
+
+    <header class="site-header">
+        <div class="wrap header-wrap header-row">
+            <a class="brand" href="#top" aria-label="На главную">
+                <img src="assets/header/LogoBuild.png" alt="Логотип строительной компании">
+            </a>
+
+            <nav class="menu" aria-label="Основная навигация">
+                <ul>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#homes">Наши дома</a></li>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#projects">Наши проекты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-contact">
+                <span>Наши контакты:</span>
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                <p>Пн-Сб: 09:00-19:00</p>
+            </div>
+
+            <div class="header-auth">
+                <a class="auth-link is-primary" href="#request">
+                    <img src="assets/header/enter.png" alt="" aria-hidden="true">
+                    <span>Вход</span>
+                </a>
+                <a class="auth-link" href="#request">
+                    <img src="assets/header/reg.png" alt="" aria-hidden="true">
+                    <span>Зарегистрироваться</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <video autoplay muted loop playsinline>
+                <source src="assets/hero/BuildVid.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+
+            <div class="wrap hero-content">
+                <p class="eyebrow">Строительная компания полного цикла</p>
+                <h1>Надёжное строительство под ключ.</h1>
+                <p class="hero-text">Проектируем, строим и сопровождаем частные дома с понятными сроками, прозрачной сметой и аккуратной работой на каждом этапе.</p>
+
+                <ul class="hero-points" aria-label="Ключевые преимущества">
+                    <li>15 лет строим дома без срыва сроков</li>
+                    <li>1000+ клиентов советуют нас знакомым</li>
+                    <li>Ежемесячные акции снижают стартовый бюджет</li>
+                </ul>
+
+                <div class="hero-actions">
+                    <a class="btn btn-blue" href="#request">Узнать цены</a>
+                    <a class="btn btn-dark" href="#contacts">Проконсультироваться</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="advantages-title">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">Почему выбирают нас</p>
+                    <h2 id="advantages-title">Преимущества, на которые можно опереться</h2>
+                    <p>Работаем без лишнего шума и обещаний ради обещаний. Делаем упор на качество, сроки и нормальную коммуникацию с заказчиком.</p>
+                </div>
+
+                <div class="adv-grid">
+                    <article class="adv-item reveal">
+                        <img class="adv-photo" src="assets/advantages/smeta.jpg" alt="Смета строительного проекта">
+                        <h3>Смета без скачков</h3>
+                        <p>Фиксируем бюджет до старта работ.</p>
+                        <small>Ты видишь стоимость и этапы заранее.</small>
+                    </article>
+
+                    <article class="adv-item reveal">
+                        <img class="adv-photo" src="assets/advantages/sroki.jpg" alt="Контроль сроков строительства">
+                        <h3>Сроки под контролем</h3>
+                        <p>Работы идут по согласованному графику.</p>
+                        <small>Ты понимаешь, что сделано и что дальше.</small>
+                    </article>
+
+                    <article class="adv-item reveal">
+                        <img class="adv-photo" src="assets/advantages/team.jpg" alt="Команда специалистов">
+                        <h3>Своя команда</h3>
+                        <p>На объекте работают постоянные специалисты.</p>
+                        <small>Ты не тратишь время на новых подрядчиков.</small>
+                    </article>
+
+                    <article class="adv-item reveal">
+                        <img class="adv-photo" src="assets/advantages/key.jpg" alt="Строительство под ключ">
+                        <h3>Один подрядчик</h3>
+                        <p>Берём проект, стройку и инженерные сети.</p>
+                        <small>Ты решаешь задачи в одном месте.</small>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="services">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">Основные услуги</p>
+                    <h2>Три ключевых направления, с которых начинается работа</h2>
+                    <p>Начинаем с важных основ, заканчиваем доработкой деталей</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card reveal" style="--reveal-delay: 0.12s;">
+                        <div class="service-image with-photo">
+                            <img class="service-photo" src="assets/services/stroitelstvo.jpg" alt="Строительство домов">
+                        </div>
+                        <div class="service-body">
+                            <h3>Строительство домов</h3>
+                            <p>Полный цикл работ от подготовки участка до сдачи готового дома под ключ.</p>
+                            <div class="service-actions">
+                                <a class="btn btn-blue btn-small" href="#request">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal" style="--reveal-delay: 0.12s;">
+                        <div class="service-image with-photo">
+                            <img class="service-photo" src="assets/services/proektirovanie.jpg" alt="Проектирование домов">
+                        </div>
+                        <div class="service-body">
+                            <h3>Проектирование</h3>
+                            <p>Планировки, фасады, конструктив и инженерные решения под участок и сценарий жизни семьи.</p>
+                            <div class="service-actions">
+                                <a class="btn btn-blue btn-small" href="#request">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal" style="--reveal-delay: 0.12s;">
+                        <div class="service-image with-photo">
+                            <img class="service-photo" src="assets/services/seti.png" alt="Инженерные сети">
+                        </div>
+                        <div class="service-body">
+                            <h3>Инженерные сети</h3>
+                            <p>Электрика, отопление, водоснабжение и вентиляция без случайных решений и лишних переделок.</p>
+                            <div class="service-actions">
+                                <a class="btn btn-blue btn-small" href="#request">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-actions reveal" style="--reveal-delay: 0.16s;">
+                    <a class="btn btn-outline btn-wide" href="#extras">Узнать больше</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="homes">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">Наши дома</p>
+                    <h2>Проекты, которые мы построили по просьбам покупателей!</h2>
+                    <p>Проектировка обсуждалась и обговаривалась, много деталей уточнялось и в итоге получилось чудо!</p>
+                </div>
+
+                <div class="home-showcase">
+                    <div class="home-visual reveal" style="--reveal-delay: 0.12s;">
+                        <div class="home-slider">
+                            <div class="home-track" data-home-track>
+                                <article class="home-slide with-photo">
+                                    <img class="home-slide-photo" src="assets/homes/ModernHouse.png" alt="Современный дом">
+                                    <div class="home-slide-inner">
+                                        <strong>Модерн</strong>
+                                        <span>Современный стиль</span>
+                                    </div>
+                                </article>
+
+                                <article class="home-slide">
+                                    <div class="home-slide-inner">
+                                        <strong>Дом 02</strong>
+                                        <span>Здесь будет фото проекта</span>
+                                    </div>
+                                </article>
+
+                                <article class="home-slide">
+                                    <div class="home-slide-inner">
+                                        <strong>Дом 03</strong>
+                                        <span>Здесь будет фото проекта</span>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="home-nav">
+                            <button type="button" data-home-prev aria-label="Предыдущий дом">
+                                <span class="nav-arrow nav-arrow-left" aria-hidden="true"></span>
+                            </button>
+                            <button type="button" data-home-next aria-label="Следующий дом">
+                                <span class="nav-arrow nav-arrow-right" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <aside class="home-info reveal" style="--reveal-delay: 0.12s;">
+                        <h3>Готовые решения под участок и образ жизни</h3>
+                        <p>Слева заложено большое место под реальные фотографии объектов. Справа остаётся краткая справка, которая не перелистывается и помогает быстро понять общий подход.</p>
+
+                        <ul class="home-list">
+                            <li>Планировки под постоянное проживание и сезонный формат</li>
+                            <li>Возможность адаптации под размеры участка и нужный метраж</li>
+                            <li>Подбор архитектурного решения без перегрузки и лишней декорации</li>
+                        </ul>
+
+                        
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-blue" id="about">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">О компании</p>
+                    <h2>Работаем спокойно и по делу</h2>
+                    <p>Держим сроки, качество и понятный процесс в одной системе.</p>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-main reveal" style="--reveal-delay: 0.12s;">
+                        <p class="about-lead">Берём на себя организацию процесса от первого разговора до сдачи дома. Нам важно, чтобы заказчик не просто получил красивый результат, а чувствовал уверенность в каждом этапе строительства.</p>
+
+                        <div class="about-actions">
+                            <a class="btn btn-blue" href="#request">Заказать консультацию</a>
+                            <a class="btn btn-dark" href="#projects">Подробнее о нас</a>
+                        </div>
+
+                        <div class="about-panel">
+                            <div class="about-point">
+                                <h3>Понятный процесс</h3>
+                                <p>Согласовываем этапы заранее, поэтому у заказчика нет ощущения, что стройка живёт отдельно от него.</p>
+                            </div>
+
+                            <div class="about-point">
+                                <h3>Нормальная коммуникация</h3>
+                                <p>На вопросы отвечаем по делу, статусы не теряются, а ключевые решения не висят неделями без ответа.</p>
+                            </div>
+
+                            <div class="about-point">
+                                <h3>Практичные решения</h3>
+                                <p>Смотрим на внешний вид и на то, как дом будет работать в эксплуатации через несколько лет.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-side reveal" style="--reveal-delay: 0.12s;">
+                        <div class="about-card">
+                            <h3>Что получает заказчик</h3>
+                            <ul class="about-list">
+                                <li>Единую команду на весь цикл работ</li>
+                                <li>Прозрачную смету и рабочий график</li>
+                                <li>Контроль ключевых этапов и аккуратную организацию объекта</li>
+                            </ul>
+                        </div>
+
+                        <div class="stats">
+                            <div class="stat">
+                                <strong>15+</strong>
+                                <span>лет на рынке</span>
+                            </div>
+
+                            <div class="stat">
+                                <strong>1000+</strong>
+                                <span>довольных клиентов</span>
+                            </div>
+
+                            <div class="stat">
+                                <strong>100+</strong>
+                                <span>реализованных домов</span>
+                            </div>
+
+                            <div class="stat">
+                                <strong>1</strong>
+                                <span>спокойный процесс под ключ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="extras">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">Дополнительные услуги</p>
+                    <h2>Закрываем важные задачи вокруг дома</h2>
+                    <p>Помогаем закрыть сопутствующие задачи после основного строительства, чтобы дом был полностью готов к жизни и эксплуатации.</p>
+                </div>
+
+                <div class="extra-grid">
+                    <article class="extra-card reveal" style="--reveal-delay: 0.1s;">
+                        <div class="extra-mark">
+                            <strong>01</strong>
+                            <span>После стройки</span>
+                        </div>
+                        <h3>Дизайн интерьера</h3>
+                        <p>Поможем связать архитектуру дома с внутренним пространством без конфликтующих решений.</p>
+                        <ul class="extra-list">
+                            <li>План мебели и света</li>
+                            <li>Подбор материалов под бюджет</li>
+                        </ul>
+                    </article>
+
+                    <article class="extra-card reveal" style="--reveal-delay: 0.1s;">
+                        <div class="extra-mark">
+                            <strong>02</strong>
+                            <span>Участок и двор</span>
+                        </div>
+                        <h3>Благоустройство участка</h3>
+                        <p>Террасы, дорожки, ограждения, освещение и аккуратная организация пространства вокруг дома.</p>
+                        <ul class="extra-list">
+                            <li>Маршруты, свет и покрытие</li>
+                            <li>Единый вид дома и участка</li>
+                        </ul>
+                    </article>
+
+                    <article class="extra-card reveal" style="--reveal-delay: 0.1s;">
+                        <div class="extra-mark">
+                            <strong>03</strong>
+                            <span>После сдачи</span>
+                        </div>
+                        <h3>Сервисное сопровождение</h3>
+                        <p>Остаёмся на связи после сдачи объекта и помогаем по вопросам эксплуатации инженерных систем.</p>
+                        <ul class="extra-list">
+                            <li>План обслуживания систем</li>
+                            <li>Поддержка по рабочим вопросам</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="section-note">Наши проекты</p>
+                    <h2>Объекты, которые можно показывать с уверенностью</h2>
+                    <p>Готовые решения, которые мы можем предложить вам прямо сейчас!</p>
+                </div>
+
+                <div class="project-showcase reveal" style="--reveal-delay: 0.08s;">
+                    <button class="project-nav project-nav-prev" type="button" data-project-prev aria-label="Предыдущий проект">
+                        <span class="nav-arrow nav-arrow-left" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="project-stage">
+                        <article class="project-card" data-project-card>
+                            <div class="project-media with-photo">
+                                <img class="project-photo" src="assets/projects/ModernHouse2.jpg" alt="Проект современного дома">
+                            </div>
+                            <div class="project-body">
+                                <h3>Коттедж в современном стиле</h3>
+                                <div class="project-meta">180 м² • 4 спальни • Московская область</div>
+                                <p>Простая геометрия, тёплый фасад и большая общая зона для семьи и гостей.</p>
+                                <div class="project-actions">
+                                    <a class="btn btn-blue btn-small" href="#request">Узнать цену</a>
+                                    <a class="btn btn-dark btn-small" href="#reviews">Отзывы</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card" data-project-card>
+                            <div class="project-media with-photo">
+                                <img class="project-photo" src="assets/projects/ModernHouse3.jpg" alt="Дом с террасой и панорамными окнами">
+                            </div>
+                            <div class="project-body">
+                                <h3>Дом с террасой и панорамными окнами</h3>
+                                <div class="project-meta">145 м² • 3 спальни • Загородный участок</div>
+                                <p>Проект с хорошим естественным светом и плавным переходом из дома во двор.</p>
+                                <div class="project-actions">
+                                    <a class="btn btn-blue btn-small" href="#request">Узнать цену</a>
+                                    <a class="btn btn-dark btn-small" href="#reviews">Отзывы</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card" data-project-card>
+                            <div class="project-media with-photo">
+                                <img class="project-photo" src="assets/projects/ModernHouse4.jpg" alt="Семейный дом для постоянного проживания">
+                            </div>
+                            <div class="project-body">
+                                <h3>Семейный дом для постоянного проживания</h3>
+                                <div class="project-meta">210 м² • 5 комнат • Под ключ</div>
+                                <p>Практичная планировка, продуманная инженерия и акцент на долговечность материалов.</p>
+                                <div class="project-actions">
+                                    <a class="btn btn-blue btn-small" href="#request">Узнать цену</a>
+                                    <a class="btn btn-dark btn-small" href="#reviews">Отзывы</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <button class="project-nav project-nav-next" type="button" data-project-next aria-label="Следующий проект">
+                        <span class="nav-arrow nav-arrow-right" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+            <div class="wrap">
+                <div class="review-top">
+                    <div class="section-head reveal">
+                        <p class="section-note">Отзывы</p>
+                        <h2 id="reviews-title">Реальные отзывы клиентов</h2>
+                        <p>Мы гордимся своими довольными покупателями не меньше, чем успешными проектами.</p>
+                    </div>
+
+                    <div class="review-actions reveal" style="--reveal-delay: 0.08s;">
+                        <button type="button" data-prev aria-label="Предыдущий отзыв">
+                            <span class="nav-arrow nav-arrow-left" aria-hidden="true"></span>
+                        </button>
+                        <button type="button" data-next aria-label="Следующий отзыв">
+                            <span class="nav-arrow nav-arrow-right" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="review-slider reveal" style="--reveal-delay: 0.12s;">
+                    <div class="review-track" data-track>
+                        <article class="review-slide">
+                            <div class="review-shot">
+                                <img class="review-shot-image" src="assets/reviews/otz1.png" alt="Скриншот отзыва клиента">
+                            </div>
+                        </article>
+
+                        <article class="review-slide">
+                            <div class="review-shot">Скрин отзыва №2</div>
+                        </article>
+
+                        <article class="review-slide">
+                            <div class="review-shot">Скрин отзыва №3</div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="request">
+            <div class="wrap form-grid">
+                <div class="request-text reveal">
+                    <div class="section-head">
+                        <p class="section-note">Форма заявки</p>
+                        <h2>Обсудим дом, бюджет и сроки</h2>
+                        <p>Оставьте заявку, и мы свяжемся с вами, чтобы спокойно обсудить задачу без навязчивого давления и пустых обещаний.</p>
+                    </div>
+
+                    <div class="contact-box">
+                        <strong>Что можно уточнить уже на первом звонке</strong>
+                        <p>Площадь дома, примерную смету, сроки старта, материалы, этапы работ и список услуг под ваш участок.</p>
+                    </div>
+                </div>
+
+                <div class="request-card reveal" style="--reveal-delay: 0.08s;">
+                    <form class="form" action="#">
+                        <label>
+                            Имя
+                            <input type="text" name="name" placeholder="Как к вам обращаться" required>
+                        </label>
+
+                        <label>
+                            Телефон
+                            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        </label>
+
+                        <label>
+                            Что планируете строить
+                            <input type="text" name="task" placeholder="Дом, баня, реконструкция">
+                        </label>
+
+                        <label>
+                            Комментарий
+                            <textarea name="message" placeholder="Коротко опишите задачу"></textarea>
+                        </label>
+
+                        <button class="btn btn-blue" type="submit">Отправить заявку</button>
+                        <small>Нажимая на кнопку, вы соглашаетесь на обработку контактных данных.</small>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <div class="wrap footer-grid reveal">
+            <div class="footer-brand">
+                <h2>Строительная компания</h2>
+                <p>Строим частные дома в строгой тёмно-синей подаче без перегруженности и лишнего визуального шума.</p>
+            </div>
+
+            <div class="footer-block">
+                <h3>Контакты</h3>
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                <a href="mailto:info@company.ru">info@company.ru</a>
+                <p>Пн-Сб: 09:00-19:00</p>
+            </div>
+
+            <div class="footer-block">
+                <h3>Местонахождение</h3>
+                <p>Москва и Московская область</p>
+                <p>Выезд на участок и встречи по предварительному согласованию.</p>
+            </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>Макет лендинга для дальнейшей ручной доработки.</p>
+        </div>
+
+        <div class="footer-rail">
+            <div class="wrap footer-rail-inner reveal" style="--reveal-delay: 0.06s;">
+                <div class="footer-drop">
+                    <button class="footer-drop-btn" type="button">
+                        <span>Наши партнёры</span>
+                        <span>&#43;</span>
+                    </button>
+                    <div class="footer-drop-list">
+                        <a href="#projects">Поставщики строительных материалов</a>
+                        <a href="#extras">Инженерные подрядчики</a>
+                        <a href="#about">Проектные партнёры</a>
+                    </div>
+                </div>
+
+                <div class="footer-drop">
+                    <button class="footer-drop-btn" type="button">
+                        <span>Наши контакты</span>
+                        <span>&#43;</span>
+                    </button>
+                    <div class="footer-drop-list">
+                        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        <a href="mailto:info@company.ru">info@company.ru</a>
+                        <a href="#contacts">Москва и Московская область</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.add("motion-ready");
+
+        const progressLine = document.querySelector(".scroll-line span");
+        const updateProgress = () => {
+            if (!progressLine) {
+                return;
+            }
+
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? scrollTop / docHeight : 0;
+            progressLine.style.width = `${progress * 100}%`;
+        };
+
+        const setupSlider = (trackSelector, prevSelector, nextSelector) => {
+            const track = document.querySelector(trackSelector);
+            if (!track) {
+                return;
+            }
+
+            const slides = Array.from(track.children);
+            const prevButton = document.querySelector(prevSelector);
+            const nextButton = document.querySelector(nextSelector);
+            let currentSlide = 0;
+
+            const showSlide = (index) => {
+                if (!slides.length) {
+                    return;
+                }
+
+                currentSlide = (index + slides.length) % slides.length;
+                track.style.transform = `translateX(-${currentSlide * 100}%)`;
+            };
+
+            if (prevButton) {
+                prevButton.addEventListener("click", () => showSlide(currentSlide - 1));
+            }
+
+            if (nextButton) {
+                nextButton.addEventListener("click", () => showSlide(currentSlide + 1));
+            }
+        };
+
+        const setupProjectCarousel = () => {
+            const cards = Array.from(document.querySelectorAll("[data-project-card]"));
+            if (!cards.length) {
+                return;
+            }
+
+            const prevButton = document.querySelector("[data-project-prev]");
+            const nextButton = document.querySelector("[data-project-next]");
+            let currentCard = 0;
+
+            const paintCards = () => {
+                cards.forEach((card, index) => {
+                    let state = "hidden";
+
+                    if (index === currentCard) {
+                        state = "active";
+                    } else if (index === currentCard - 1) {
+                        state = "prev";
+                    } else if (index === currentCard + 1) {
+                        state = "next";
+                    }
+
+                    card.dataset.state = state;
+                    card.setAttribute("aria-hidden", state === "active" ? "false" : "true");
+                });
+
+                if (prevButton) {
+                    prevButton.disabled = currentCard === 0;
+                }
+
+                if (nextButton) {
+                    nextButton.disabled = currentCard === cards.length - 1;
+                }
+            };
+
+            const showCard = (index) => {
+                currentCard = Math.max(0, Math.min(index, cards.length - 1));
+                paintCards();
+            };
+
+            if (prevButton) {
+                prevButton.addEventListener("click", () => showCard(currentCard - 1));
+            }
+
+            if (nextButton) {
+                nextButton.addEventListener("click", () => showCard(currentCard + 1));
+            }
+
+            paintCards();
+        };
+
+        const revealItems = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+
+                    entry.target.classList.add("is-visible");
+                    revealObserver.unobserve(entry.target);
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -20px 0px"
+            });
+
+            revealItems.forEach((item) => {
+                revealObserver.observe(item);
+            });
+        } else {
+            revealItems.forEach((item) => {
+                item.classList.add("is-visible");
+            });
+        }
+
+        updateProgress();
+        window.addEventListener("scroll", updateProgress, { passive: true });
+        window.addEventListener("resize", updateProgress);
+
+        setupSlider("[data-track]", "[data-prev]", "[data-next]");
+        setupSlider("[data-home-track]", "[data-home-prev]", "[data-home-next]");
+        setupProjectCarousel();
+    </script>
+</body>
+</html>
